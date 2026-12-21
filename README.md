@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Rokibur Rahman Shaan 👋</h1>
+<h1 align="center">Hi, I'm Shaan 👋</h1>
 
 <p align="center">
   <b>Head of Product at <a href="https://contentkingbd.com">Content King</a></b><br/>
